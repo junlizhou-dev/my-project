@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人简历</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 头部个人信息 -->
+        <header class="header">
+            <div class="profile-section">
+                <div class="photo-placeholder">
+                    <div class="photo-icon">👤</div>
+                </div>
+                <div class="personal-info">
+                    <h1 class="name">张三</h1>
+                    <p class="title">前端开发工程师</p>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span class="icon">📧</span>
+                            <span>zhangsan@email.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="icon">📱</span>
+                            <span>138-0000-0000</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="icon">📍</span>
+                            <span>北京市朝阳区</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- 主要内容区域 -->
+        <main class="main-content">
+            <!-- 教育经历 -->
+            <section class="section">
+                <h2 class="section-title">教育经历</h2>
+                <div class="education-item">
+                    <h3>清华大学</h3>
+                    <p class="degree">计算机科学与技术 硕士</p>
+                    <p class="period">2018-2021</p>
+                    <p class="description">主修前端开发、数据结构、算法等课程，获得优秀毕业生称号</p>
+                </div>
+                <div class="education-item">
+                    <h3>北京大学</h3>
+                    <p class="degree">软件工程 学士</p>
+                    <p class="period">2014-2018</p>
+                    <p class="description">学习软件工程基础理论，参与多个项目开发实践</p>
+                </div>
+            </section>
+
+            <!-- 技能特长 -->
+            <section class="section">
+                <h2 class="section-title">技能特长</h2>
+                <div class="skills-grid">
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">HTML/CSS</span>
+                            <span class="skill-percent">95%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 95%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">JavaScript</span>
+                            <span class="skill-percent">90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">React</span>
+                            <span class="skill-percent">85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Vue.js</span>
+                            <span class="skill-percent">80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Node.js</span>
+                            <span class="skill-percent">75%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 75%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">UI/UX设计</span>
+                            <span class="skill-percent">70%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 70%"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 项目经验 -->
+            <section class="section">
+                <h2 class="section-title">项目经验</h2>
+                <div class="project-item">
+                    <h3>电商平台前端重构</h3>
+                    <p class="project-period">2022.03 - 2022.08</p>
+                    <p class="project-description">负责电商平台的前端重构工作，使用React + TypeScript技术栈，优化页面加载速度40%，提升用户体验</p>
+                    <ul class="project-tech">
+                        <li>React</li>
+                        <li>TypeScript</li>
+                        <li>Ant Design</li>
+                    </ul>
+                </div>
+                <div class="project-item">
+                    <h3>移动端H5应用开发</h3>
+                    <p class="project-period">2021.09 - 2022.02</p>
+                    <p class="project-description">开发企业级移动端H5应用，支持多端适配，实现流畅的用户交互体验</p>
+                    <ul class="project-tech">
+                        <li>Vue.js</li>
+                        <li>Vant UI</li>
+                        <li>Webpack</li>
+                    </ul>
+                </div>
+                <div class="project-item">
+                    <h3>数据可视化平台</h3>
+                    <p class="project-period">2021.03 - 2021.08</p>
+                    <p class="project-description">构建企业数据可视化平台，使用Echarts实现多种图表展示，支持数据实时更新</p>
+                    <ul class="project-tech">
+                        <li>JavaScript</li>
+                        <li>Echarts</li>
+                        <li>Canvas</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- 自我评价 -->
+            <section class="section">
+                <h2 class="section-title">自我评价</h2>
+                <div class="self-evaluation">
+                    <p>5年前端开发经验，热爱技术，对用户体验有深刻理解。具备良好的团队协作能力和沟通能力，能够快速适应新技术。工作认真负责，注重代码质量和项目进度，追求极致的用户体验。</p>
+                    <p>熟悉前端工程化、性能优化、跨端开发等技术，能够独立完成项目从0到1的开发。持续学习新技术，关注行业发展趋势。</p>
+                </div>
+            </section>
+        </main>
+
+        <!-- 页脚 -->
+        <footer class="footer">
+            <p>&copy; 2024 张三 - 个人简历</p>
+        </footer>
+    </div>
+</body>
+</html>
